@@ -16,6 +16,7 @@ MindMate is a mobile-first mental health and mood tracking app built for hackath
 - Crisis resources screen with India helplines
 - Auto crisis prompt after 3 consecutive `terrible` days
 - Settings: name personalization, light/dark toggle, reminder time
+- Journal/history PDF export via share sheet
 - Local persistence using AsyncStorage
 
 ## Tech Stack
@@ -26,6 +27,7 @@ MindMate is a mobile-first mental health and mood tracking app built for hackath
 - Expo Notifications
 - React Native Chart Kit
 - React Native Calendars
+- Expo Print + Expo Sharing
 
 ## Setup
 
@@ -57,6 +59,16 @@ npx expo start
 
 Then scan QR in Expo Go.
 
+## Project Structure
+
+- `src/navigation` app navigation stacks/tabs
+- `src/screens` all app screens
+- `src/components` reusable UI cards/buttons/inputs
+- `src/store` app data context and persistence
+- `src/services` AI, notifications, PDF export, insights and date helpers
+- `src/theme` light/dark design tokens
+- `src/types` domain models and declarations
+
 ## APK / Build
 
 For Android build:
@@ -79,5 +91,6 @@ npx eas build -p android
 - Low mood => AI suggestions
 - Home weekly graph/stats
 - History + Insights
-- Crisis modal after 3 terrible days in a row
+- Crisis resources auto-open after 3 terrible days in a row
 - Settings persistence after restart
+- PDF export from Settings screen
